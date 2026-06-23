@@ -1,0 +1,5 @@
+# Finger Math AR — BU1 Gamification prototype
+# Python 3.11 (รองรับ 3.8–3.12)
+opencv-python>=4.8.0
+mediapipe>=0.10.9
+numpy>=1.24,<2.0   # mediapipe 0.10.x ยังไม่รองรับ numpy 2.0 — pin ไว้กัน conflict

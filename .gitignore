@@ -1,0 +1,11 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# MediaPipe model (โหลดเองตาม README — ไม่ commit ไฟล์ใหญ่)
+hand_landmarker.task
+
+# OS
+.DS_Store
